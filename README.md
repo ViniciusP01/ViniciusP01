@@ -35,4 +35,4 @@ Os projetos são de clientes, então o código fica privado por contrato. Cada r
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/vinicius-petersen-548560356/)
+[LinkedIn](https://www.linkedin.com/in/viniciuspetersen-dev/)
