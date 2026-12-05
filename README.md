@@ -2,7 +2,7 @@
 
 Estudo Ciência da Computação na UNIP, em Ribeirão Preto (SP), e procuro estágio em back-end com Python ou em inteligência artificial.
 
-Faço sites para clientes, incluindo a parte de servidor. No site da Nikola Professional Detailing, o formulário de orçamento roda numa função serverless que valida os dados, manda SMS pelo Twilio, envia e-mail e registra o contato no CRM.
+Há um ano trabalho como freelancer, fazendo sites para clientes, incluindo a parte de servidor. No site da Nikola Professional Detailing, o formulário de orçamento roda numa função serverless que valida os dados, manda SMS pelo Twilio, envia e-mail e registra o contato no CRM.
 
 O código dos clientes é privado. Cada repositório abaixo descreve o projeto, a arquitetura e a minha parte nele, com prints e link para o site no ar.
 
